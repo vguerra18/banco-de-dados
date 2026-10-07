@@ -1,0 +1,84 @@
+1) Crie uma tabela de configuração de progressão na carreira de pilotos 
+que possua apenas três campos:
+- Um número inteiro que represente a quantidade de anos na carreira;
+- Um percentual de acréscimo sobre o salário base;
+- O valor de um bônus fixo por permanência.
+
+Exemplos de registros:
+(5,    6.0,     0.0)   -> De 0 até 5 anos (inclusive): acréscimo de 6% e sem bônus
+(15,  24.0,     0.0)   -> De 6 até 15 anos (inclusive): acréscimo de 24% e sem bônus
+(25,  50.0,     0.0)   -> De 16 até 25 anos (inclusive): acréscimo de 50% e sem bônus
+(100, 55.0,  7000.0)   -> Acima de 25 anos: acréscimo de 55% e bônus de $7000
+
+1.a) Crie uma função que:
+- Exclua todos os registros existentes da tabela de configuração;
+- Contenha comandos de inserção para povoá-la novamente.
+
+Observação: Caso deseje alterar as configurações, 
+basta editar essa função e executá-la novamente.
+
+1.b) Crie uma função que utilize cursores para exibir a tabela de configuração de forma amigável,
+explicando claramente o significado de cada faixa (intervalo de anos, percentual aplicado e bônus).
+
+===================================================================================================
+(Este é um exemplo fictício)
+
+2) Crie outra tabela de configuração para níveis ANAC, que deve ser parametrizável
+(definida pelo próprio usuário), contendo os seguintes campos:
+- Faixa inicial do código ANAC;
+- Faixa final do código ANAC;
+- Bônus fixo aplicado sobre o salário base.
+
+Exemplos de registros:
+(1,       0,    900000,     0.0)   -> Até 900000 (inclusive): sem bônus
+(2,  900001,   1150000,   700.0)   -> De 900001 até 1150000 (inclusive): bônus de $700
+(3, 1150001,   1350000,  1875.0)   -> De 1150001 até 1350000 (inclusive): bônus de $1875
+(4, 1350001,         0,  3200.0)   -> A partir de 1350001: bônus de $3200 
+                                   -> (0 indica ausência de limite superior)
+
+2.a) Proceda de maneira análoga ao item 1.a):
+- Crie uma função para excluir os registros existentes;
+- Insira novos dados para povoar a tabela de níveis ANAC.
+
+2.b) Proceda de maneira análoga ao item 1.b):
+- Crie uma função que utilize cursores para exibir a tabela de forma clara e amigável,
+destacando os intervalos de códigos ANAC e os respectivos bônus aplicados.
+
+===================================================================================================
+
+3) Crie uma função de banco de dados que receba como parâmetro 
+o salário base da categoria de pilotos
+e atualize os salários de todos os pilotos de forma individualizada.
+
+Assuma que todos os pilotos iniciaram suas carreiras com exatos 23 anos de idade.
+
+O salário final de cada piloto deve considerar:
+- O salário base da categoria;
+- A quantidade de anos completos na carreira, conforme a tabela do item 1;
+- O nível ANAC do piloto, conforme a tabela do item 2.
+
+É obrigatório percorrer os registros dos pilotos utilizando cursores, 
+atualizando-os individualmente.
+Para identificar os percentuais de acréscimo e os bônus, 
+também devem ser utilizados cursores
+nas tabelas de configuração (item 1 e item 2). 
+
+O objetivo é exercitar o uso de cursores, não otimizar a performance!
+
+A função deve retornar uma tabela contendo as seguintes informações dos pilotos:
+- id;
+- nome;
+- CPF;
+- data de nascimento;
+- idade em anos completos;
+- cidade de residência;
+- sexo (masculino ou feminino);
+- matrícula;
+- código ANAC;
+- nível ANAC;
+- salário base ($);
+- total de acréscimos ($);
+- total de bônus ($);
+- salário final ($).
+
+3.a) faça chamadas de testes da função;
