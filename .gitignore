@@ -1,0 +1,28 @@
+# Arquivos locais e credenciais
+.env
+.env.*
+!.env.example
+.pgpass
+.pg_service.conf
+.aws/
+.agents/
+.codex/
+.vscode/
+.idea/
+*.log
+*.bak
+*.swp
+.DS_Store
+
+# Dados completos: manter localmente; usar a amostra e a fonte documentada
+outros_trab/trabalhofinal/bank_fraud.csv
+outros_trab/trabalhofinal/bank_fraud.csv.gz
+
+# Copia identica; o exercicio usa controle_voo/fakenames.csv
+normaliza/fakenames.csv
+
+# Backups de banco e artefatos de validacao
+*.dump
+*.backup
+validacao-local/
+
