@@ -1,0 +1,6 @@
+< 18.5          'abaixo do peso'
+[18.5, 25)      'peso normal'
+[25, 30)        'excesso de peso'
+[30, 35)        'obesidade G1'
+[35, 40)        'obesidade G2'
+>=40            'obesidade G3
